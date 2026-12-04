@@ -6,7 +6,7 @@
   root.id = "sks-subsidy-widget";
   root.innerHTML = `
     <button class="sksw-launcher" type="button" aria-expanded="false" aria-controls="sksw-panel">
-      <span class="sksw-launcher-icon">☀</span><span data-en="Check Solar Subsidy" data-or="ସୋଲାର ସବସିଡି ଜାଣନ୍ତୁ" >My Subsidy</span>
+      <span class="sksw-launcher-icon">☀</span><span data-en="Subsidy" data-or="ସବସିଡି" >Subsidy</span>
     </button>
     <section class="sksw-panel" id="sksw-panel" role="dialog" aria-modal="false" aria-label="SKS Solar subsidy details" hidden>
       <header class="sksw-head">

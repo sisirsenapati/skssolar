@@ -118,3 +118,56 @@
   #sks-subsidy-widget .sksw-head { padding: 19px 16px 16px !important; min-height: 128px; }
   #sks-subsidy-widget .sksw-head h2 { margin-right: 78px !important; font-size: 21px !important; }
 }
+
+
+/* v4: constrain popup height to the visible viewport and keep scrolling inside it */
+#sks-subsidy-widget .sksw-panel {
+  top: auto !important;
+  bottom: 166px !important;
+  max-height: min(64vh, 560px) !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+}
+#sks-subsidy-widget .sksw-head {
+  min-height: 0 !important;
+  padding: 17px 18px 14px !important;
+}
+#sks-subsidy-widget .sksw-head h2 {
+  font-size: 20px !important;
+  line-height: 1.22 !important;
+  margin-bottom: 6px !important;
+}
+#sks-subsidy-widget .sksw-head p {
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+}
+#sks-subsidy-widget .sksw-body {
+  padding: 12px 15px 14px !important;
+}
+#sks-subsidy-widget .sksw-intro {
+  margin-bottom: 8px !important;
+  font-size: 11px !important;
+}
+#sks-subsidy-widget .sksw-table th { padding: 8px 5px !important; }
+#sks-subsidy-widget .sksw-table td { padding: 8px 5px !important; }
+#sks-subsidy-widget .sksw-select-title { margin-top: 11px !important; }
+#sks-subsidy-widget .sksw-option { padding-top: 7px !important; padding-bottom: 7px !important; }
+#sks-subsidy-widget .sksw-result { margin: 9px 0 !important; padding: 9px 11px !important; }
+#sks-subsidy-widget .sksw-result strong { font-size: 22px !important; }
+#sks-subsidy-widget .sksw-form { margin-top: 8px !important; }
+#sks-subsidy-widget .sksw-cta { margin-top: 8px !important; padding: 10px 12px !important; }
+#sks-subsidy-widget .sksw-footnote { margin-top: 7px !important; }
+@media(max-width:600px) {
+  #sks-subsidy-widget .sksw-panel {
+    right: 8px !important;
+    bottom: 145px !important;
+    width: calc(100vw - 16px) !important;
+    max-height: min(62vh, 490px) !important;
+  }
+}
+@media(max-height:700px) {
+  #sks-subsidy-widget .sksw-panel {
+    max-height: calc(100dvh - 175px) !important;
+  }
+}
