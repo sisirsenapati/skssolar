@@ -2707,3 +2707,41 @@ h2 {
     flex-direction: column;
   }
 }
+/* Header WhatsApp button */
+.nav-whatsapp {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* margin-left: 12px; */
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(145deg, #25d366, #128c4a);
+  box-shadow: 0 5px 16px rgba(18, 140, 74, .25);
+  transition: transform .25s ease, box-shadow .25s ease;
+  flex-shrink: 0;
+}
+
+.nav-whatsapp svg {
+  width: 25px;
+  height: 25px;
+}
+
+.nav-whatsapp:hover {
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 8px 20px rgba(18, 140, 74, .35);
+}
+
+@media (max-width: 768px) {
+  .nav-whatsapp {
+    margin: 12px 0;
+  }
+}
+.nav a[href="#calculator"] {
+    font-weight: 600;
+}
+
+.nav a[href="#calculator"]:hover {
+    color: #198754;
+}
