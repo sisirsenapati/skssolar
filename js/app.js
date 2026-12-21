@@ -220,51 +220,127 @@ document.addEventListener("keydown", (event) => {
 
 
 // 4. WHATSAPP ENQUIRY FORM
+// const contactForm = document.getElementById("contactForm");
+
+// if (contactForm) {
+//   contactForm.addEventListener("submit", (event) => {
+//     event.preventDefault();
+
+//     if (!contactForm.reportValidity()) {
+//       return;
+//     }
+
+//     const name = document.getElementById("customerName").value.trim();
+//     const phone = document.getElementById("customerPhone").value.trim();
+//     const email = document.getElementById("customerEmail").value.trim();
+//     const service = document.getElementById("serviceType").value;
+//     const message = document.getElementById("customerMessage").value.trim();
+
+//     // Basic phone validation
+//     if (!/^[6-9]\d{9}$/.test(phone)) {
+//       alert("Please enter a valid 10-digit Indian mobile number.");
+//       return;
+//     }
+
+//     const whatsappNumber = "919861116342";
+
+//     const whatsappMessage = [
+//       "Hello SKS Solar System,",
+//       "",
+//       "I would like to enquire about your services.",
+//       "",
+//       `Name: ${name}`,
+//       `Phone: ${phone}`,
+//       `Email: ${email || "Not provided"}`,
+//       `Service: ${service}`,
+//       `Requirement: ${message || "Not provided"}`,
+//       "",
+//       "Please contact me to discuss further.",
+//       "",
+//       "Thank you."
+//     ].join("\n");
+
+//     const whatsappURL =
+//       `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+//     window.open(whatsappURL, "_blank", "noopener,noreferrer");
+//   });
+// }
+// 4. WHATSAPP ENQUIRY FORM
+
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
 
-    if (!contactForm.reportValidity()) {
-      return;
-    }
+    contactForm.addEventListener("submit", (event) => {
 
-    const name = document.getElementById("customerName").value.trim();
-    const phone = document.getElementById("customerPhone").value.trim();
-    const email = document.getElementById("customerEmail").value.trim();
-    const service = document.getElementById("serviceType").value;
-    const message = document.getElementById("customerMessage").value.trim();
+        event.preventDefault();
 
-    // Basic phone validation
-    if (!/^[6-9]\d{9}$/.test(phone)) {
-      alert("Please enter a valid 10-digit Indian mobile number.");
-      return;
-    }
+        if (!contactForm.reportValidity()) {
+            return;
+        }
 
-    const whatsappNumber = "919861116342";
+        const name = document.getElementById("customerName").value.trim();
+        const phone = document.getElementById("customerPhone").value.trim();
+        const email = document.getElementById("customerEmail").value.trim();
 
-    const whatsappMessage = [
-      "Hello SKS Solar System,",
-      "",
-      "I would like to enquire about your services.",
-      "",
-      `Name: ${name}`,
-      `Phone: ${phone}`,
-      `Email: ${email || "Not provided"}`,
-      `Service: ${service}`,
-      `Requirement: ${message || "Not provided"}`,
-      "",
-      "Please contact me to discuss further.",
-      "",
-      "Thank you."
-    ].join("\n");
+        const customerType = document.getElementById("customerType").value;
+        const location = document.getElementById("customerLocation").value.trim();
+        const monthlyBill = document.getElementById("monthlyBill").value;
+        const roofType = document.getElementById("roofType").value;
 
-    const whatsappURL =
-      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+        const service = document.getElementById("serviceType").value;
+        const message = document.getElementById("customerMessage").value.trim();
 
-    window.open(whatsappURL, "_blank", "noopener,noreferrer");
-  });
+        // Validate Indian mobile number
+        if (!/^[6-9]\d{9}$/.test(phone)) {
+            alert("Please enter a valid 10-digit Indian mobile number.");
+            return;
+        }
+
+        // SKS Solar WhatsApp number
+        const whatsappNumber = "919861116342";
+
+        // Prepare customer enquiry
+        const whatsappMessage = [
+
+            "🌞 NEW SOLAR ENQUIRY - SKS SOLAR",
+
+            "------------------------------",
+
+            `Customer Type: ${customerType}`,
+
+            `Name: ${name}`,
+
+            `Mobile: ${phone}`,
+
+            `Email: ${email || "Not provided"}`,
+
+            `Location: ${location}`,
+
+            `Monthly Electricity Bill: ${monthlyBill}`,
+
+            `Roof Type: ${roofType || "Not specified"}`,
+
+            `Interested Service: ${service}`,
+
+            `Additional Requirements: ${message || "Not provided"}`,
+
+            "------------------------------",
+
+            "Source: SKS Solar Website",
+
+            "Please contact me regarding this enquiry."
+
+        ].join("\n");
+
+        const whatsappURL =
+            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+        window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+    });
+
 }
 
 /* =========================================
