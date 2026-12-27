@@ -299,7 +299,7 @@ if (contactForm) {
         }
 
         // SKS Solar WhatsApp number
-        const whatsappNumber = "919861116342";
+        const whatsappNumber = "917077689465"; // Replace with your actual WhatsApp number
 
         // Prepare customer enquiry
         const whatsappMessage = [

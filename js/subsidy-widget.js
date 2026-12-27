@@ -81,7 +81,7 @@
     if (!/^[6-9][0-9]{9}$/.test(phone)) { root.querySelector("#sksw-phone").focus(); alert("Please enter a valid 10-digit mobile number."); return; }
     const r = totals[selected];
     const message = `Hello SKS Solar System, I want a free rooftop solar consultation.%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0ASystem size: ${selected} kW%0AIndicative subsidy: ${encodeURIComponent(money(r.total))} (Central ${encodeURIComponent(money(r.central))} + Odisha ${encodeURIComponent(money(r.state))})%0APlease confirm eligibility and next steps.`;
-    window.open("https://wa.me/919861116342?text=" + message, "_blank", "noopener,noreferrer");
+    window.open("https://wa.me/917077689465?text=Hello%20SKS%20Solar%2C%0A%0AI%20am%20interested%20in%20rooftop%20solar%20installation%20under%20PM%20Surya%20Ghar%20or%20a%20commercial/industrial%20solar%20project.%0A%0AName%3A%0ALocation%3A%0AConsumer%20Category%3A%20Residential%20/%20Commercial%20/%20Industrial%0AMonthly%20Electricity%20Bill%3A%0ARequired%20Solar%20Capacity%3A%0A%0APlease%20guide%20me%20regarding%20eligibility%2C%20applicable%20subsidy%2C%20pricing%20and%20site%20inspection.%0A%0AThank%20you." + message, "_blank", "noopener,noreferrer");
   });
   skswUpdate(3);
 })();

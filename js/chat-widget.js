@@ -11,7 +11,7 @@
   // Prevent duplicate widget initialization
   if (document.getElementById("sks-chat-root")) return;
 
-  const WHATSAPP_NUMBER = "919861116342";
+  const WHATSAPP_NUMBER = "917077689465"; // SKS Solar WhatsApp number
   const AI_AVATAR_PATH = "/assets/images/chatbot.png";
 
   let currentLanguage = "en";
