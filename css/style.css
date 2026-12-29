@@ -3206,3 +3206,298 @@ h2 {
     transition: none;
   }
 }
+
+/* ==========================================
+   SKS SOLAR - PREMIUM MATERIAL AMC DESIGN
+   ========================================== */
+
+#amc.amc-section {
+  padding: 75px 0 110px !important;
+  background: #f3f6f3 !important;
+  overflow: hidden;
+}
+
+#amc .amc-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  padding: 0 15px;
+  text-align: center;
+}
+
+#amc .amc-heading .section-kicker {
+  color: #438052 !important;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+#amc .amc-heading h2 {
+  font-size: clamp(27px, 4vw, 39px) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -1px !important;
+  color: #142f38 !important;
+  margin: 10px 0 15px !important;
+}
+
+#amc .amc-heading h2 span {
+  color: #4e9361 !important;
+}
+
+#amc .amc-heading p {
+  max-width: 590px;
+  margin: auto;
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+  color: #65746e !important;
+}
+
+/* SERVICE CARD GRID */
+
+#amc .amc-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* PREMIUM MATERIAL CARDS */
+
+#amc .amc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 30px !important;
+  background: #ffffff !important;
+  border: 1px solid #e5ece6 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 3px 8px rgba(22,55,38,.04),
+              0 12px 32px rgba(22,55,38,.07) !important;
+  overflow: hidden;
+  transition: transform .25s ease,
+              box-shadow .25s ease;
+}
+
+#amc .amc-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg,#39764b,#8abf86);
+}
+
+#amc .amc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 38px rgba(22,55,38,.12) !important;
+}
+
+#amc .amc-card-featured {
+  background: #fafffa !important;
+  border-color: #c5ddc8 !important;
+}
+
+#amc .amc-tag {
+  display: inline-flex !important;
+  align-self: flex-start;
+  align-items: center;
+  padding: 7px 12px !important;
+  margin: 5px 0 15px !important;
+  border-radius: 30px;
+  background: #eaf4eb;
+  color: #347347 !important;
+  font-size: 10px !important;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+#amc .amc-card h3 {
+  color: #15323a !important;
+  font-size: 24px !important;
+  line-height: 1.3 !important;
+  margin: 0 0 9px !important;
+  letter-spacing: -.5px;
+}
+
+#amc .amc-card > p {
+  color: #68766f !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+  min-height: 45px;
+  margin-bottom: 18px !important;
+}
+
+/* SERVICE CHECKLIST */
+
+#amc .amc-card ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 25px !important;
+}
+
+#amc .amc-card li {
+  position: relative;
+  display: block;
+  padding: 10px 0 10px 30px !important;
+  border-bottom: 1px solid #edf1ed !important;
+  color: #455850 !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+
+#amc .amc-card li:before {
+  content: "✓" !important;
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 19px;
+  height: 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #e8f4e9;
+  color: #397b4b !important;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+#amc .amc-card .button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: auto;
+  border-radius: 12px !important;
+  font-size: 12px;
+  letter-spacing: .1px;
+  box-shadow: 0 5px 14px rgba(42,105,60,.12);
+}
+
+/* FOUR BENEFIT CARDS */
+
+#amc .amc-details-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 15px;
+  margin-top: 28px;
+}
+
+#amc .amc-details-grid > div {
+  padding: 21px 17px !important;
+  border: 1px solid #e5ece6 !important;
+  border-radius: 15px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 14px rgba(22,55,38,.04);
+}
+
+#amc .amc-details-grid b {
+  color: #214d32 !important;
+  font-size: 13px !important;
+  margin-bottom: 8px;
+}
+
+#amc .amc-details-grid span {
+  color: #68766f !important;
+  font-size: 11px !important;
+  line-height: 1.7 !important;
+}
+
+/* SERVICE TERMS */
+
+#amc .amc-note {
+  margin-top: 24px !important;
+  padding: 23px !important;
+  background: #e9f1e9 !important;
+  border: 1px solid #d6e5d7 !important;
+  border-left: 4px solid #528e5e !important;
+  border-radius: 13px !important;
+}
+
+#amc .amc-note > strong {
+  color: #214d32 !important;
+  font-size: 14px !important;
+  margin-bottom: 10px;
+}
+
+#amc .amc-note p {
+  color: #5d6d64 !important;
+  font-size: 11px !important;
+  line-height: 1.8 !important;
+}
+
+/* TABLET */
+
+@media(max-width:850px) {
+  #amc .amc-details-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+  #amc.amc-section {
+    padding: 45px 0 120px !important;
+  }
+
+  #amc .amc-heading {
+    margin-bottom: 25px;
+    text-align: left;
+    padding: 0 3px;
+  }
+
+  #amc .amc-heading h2 {
+    font-size: 29px !important;
+    line-height: 1.2 !important;
+    letter-spacing: -.7px !important;
+  }
+
+  #amc .amc-heading p {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+  }
+
+  #amc .amc-grid {
+    grid-template-columns: 1fr !important;
+    gap: 18px;
+  }
+
+  #amc .amc-card {
+    padding: 23px 19px !important;
+    border-radius: 17px !important;
+  }
+
+  #amc .amc-card h3 {
+    font-size: 21px !important;
+  }
+
+  #amc .amc-card > p {
+    min-height: 0;
+    font-size: 12px !important;
+  }
+
+  #amc .amc-card li {
+    font-size: 12px !important;
+    padding: 9px 0 9px 28px !important;
+  }
+
+  #amc .amc-details-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  #amc .amc-details-grid > div {
+    padding: 15px 12px !important;
+  }
+
+  #amc .amc-note {
+    padding: 17px !important;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  #amc .amc-card {
+    transition: none;
+  }
+}
