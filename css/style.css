@@ -3501,3 +3501,30 @@ h2 {
     transition: none;
   }
 }
+.sks-whatsapp-float {
+  position: fixed;
+  right: 194px;
+  bottom: 109px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  z-index: 99992;
+  box-shadow: 0 4px 14px rgba(0,0,0,.2);
+  text-decoration: none;
+}
+
+@media(max-width:600px) {
+  .sks-whatsapp-float {
+    right: 166px;
+    bottom: 92px;
+    width: 42px;
+    height: 42px;
+    font-size: 25px;
+  }
+}
