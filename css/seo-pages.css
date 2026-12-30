@@ -1,0 +1,22 @@
+/* SKS Solar SEO landing pages and shared footer social links */
+.footer-social-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.footer-social-links a{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#fff;font-size:12px;font-weight:700}
+.footer-social-links a:hover{background:rgba(255,255,255,.1)}
+.seo-page{min-height:65vh;padding:64px 0 82px;background:linear-gradient(180deg,#f6faf6 0%,#fff 55%)}
+.seo-page .eyebrow{color:#42794d;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+.seo-page h1{font-size:clamp(34px,5vw,56px);letter-spacing:-1.8px;color:#102b35;max-width:850px;margin-bottom:18px}
+.seo-page h1 span{color:#5b9364}
+.seo-page .lead{font-size:18px;max-width:780px;line-height:1.7;margin-bottom:26px}
+.seo-page .seo-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 38px}
+.seo-page .seo-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;background:#102b35;color:#fff;font-weight:700}
+.seo-page .seo-button.secondary{background:#eaf2eb;color:#244d31}
+.seo-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.seo-card{background:#fff;border:1px solid #e7ece8;border-radius:18px;padding:24px;box-shadow:0 12px 35px rgba(24,49,40,.05)}
+.seo-card h2{font-size:22px;letter-spacing:-.5px;margin-bottom:10px;color:#102b35}
+.seo-card p,.seo-card li{color:#69767b}
+.seo-card ul{padding-left:20px;margin-top:10px}
+.seo-card li{margin:7px 0}
+.seo-note{margin-top:24px;padding:18px 20px;border-left:4px solid #5b9364;background:#f4f8f3;border-radius:8px;color:#42554a}
+.seo-page .breadcrumb{font-size:13px;color:#69767b;margin-bottom:26px}
+.seo-page .breadcrumb a{color:#42794d;text-decoration:underline}
+@media(max-width:700px){.seo-page{padding:44px 0 60px}.seo-content{grid-template-columns:1fr}.seo-page .lead{font-size:16px}}
